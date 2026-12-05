@@ -1,6 +1,6 @@
 # Cauê R.
 
-**Software Engineer · TypeScript & Java · AI Agents & LLMs · AWS · Go · DevOps & Cloud**\
+**Software Engineer · TypeScript & Java · AI Agents & LLMs · AWS · Go · DevOps & Cloud · Swift**\
 CS Student @ Uni-FACEF 
 
 I build software that runs real workflows: back-end systems, automations and AI-powered tools for clients and for myself. I work across the stack, from the API and the database to the container, the pipeline and the cloud underneath, and I'm going deeper into systems programming and distributed systems.
